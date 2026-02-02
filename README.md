@@ -46,7 +46,7 @@ sequenceDiagram
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/kittyauth.git
+    git clone https://github.com/pog5/kittyauth.git
     cd kittyauth
     ```
 
